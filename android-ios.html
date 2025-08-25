@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>VainHub – Download Vainglory (Android)</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <style>
+    /* Same blue-toned theme from index.html */
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body {
+      background: linear-gradient(135deg, #081022 0%, #0f1a35 25%, #0a1830 50%, #0f1a35 75%, #081022 100%);
+      color: #e6e6ff;
+      min-height: 100vh;
+      background-attachment: fixed;
+    }
+    header {
+      background-color: rgba(8, 16, 40, 0.95);
+      padding: 1.5rem 5%;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+      text-align: center;
+      border-bottom: 1px solid #254077;
+    }
+    .logo { display: flex; justify-content: center; align-items: center; gap: 12px; font-size: 2.2rem; font-weight: 800; color: #4c82e0; text-shadow: 0 0 10px rgba(3, 19, 85, 0.5); }
+    .logo-icon { color: #3a75e6; font-size: 2.5rem; }
+    .container { max-width: 900px; margin: 3rem auto; padding: 0 2rem; line-height: 1.6; }
+    h1 { font-size: 2.8rem; margin-bottom: 1.2rem; background: linear-gradient(to right, #4c82e0, #3a75e6, #2e5ac7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3); }
+    h2 { font-size: 2rem; margin-top: 2rem; margin-bottom: 0.8rem; color: #4c82e0; text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3); }
+    ul { margin-left: 1.2rem; margin-bottom: 1.5rem; }
+    a { color: #3a75e6; text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    .note { font-style: italic; opacity: 0.9; margin-bottom: 1.5rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <i class="fas fa-crown logo-icon"></i>
+      <a href="index.html" style="text-decoration: none; color: inherit;"><span><strong>VainHub by PatPetPot</strong></span></a>
+    </div>
+  </header>
+
+  <div class="container">
+    <a href="index.html" class="back-button"><i class="fas fa-arrow-left"></i> Back to Home</a>
+    <h1>Android</h1>
+    <p>This guide follows the Android installation method provided by <a href="https://github.com/xXBuilderBXx" target="_blank">xXBuilderBXx</a> via GitHub Gist, bypassing Google Play due to availability issues. Includes both a convenient "New Method" and a fallback "Old Method".</p>
+
+    <h2>New Method (Recommended)</h2>
+    <ul>
+      <li>Download the combined <a href="https://cdn.fluxpoint.dev/Vainglory.xapk">Vainglory.xapk</a> (includes APK + OBB in one file)</li>
+      <li>Install <a href="https://play.google.com/store/apps/details?id=br.com.erosalebsiniz.xapksinstaller">XAPKS Installer</a> from Google Play</li>
+      <li>Run XAPKS Installer → tap "Install" → select the downloaded <code>.xapk</code> file → install</li>
+      <li>Launch the game, grant file access, choose where to unpack the OBB → wait for completion</li>
+    </ul>
+    <p class="note">Android 13+ users may face restrictions moving OBB files manually, but the XAPKS method handles it automatically.</p>
+
+    <h2>Old Method (Manual Install)</h2>
+    <ul>
+      <li>Download the APK: <a href="https://cdn.fluxpoint.dev/Vainglory.apk">Vainglory.apk</a></li>
+      <li>Download the OBB file: <a href="https://cdn.fluxpoint.dev/Vainglory.obb">Vainglory.obb</a></li>
+      <li>Use a file manager (e.g., <a href="https://play.google.com/store/apps/details?id=com.ghisler.android.TotalCommander">Total Commander</a>)</li>
+      <li>Move <code>main.147219.com.superevilmegacorp.game.obb</code> to <code>/Android/obb/com.superevilmegacorp.game/</code> (create folder if needed)</li>
+      <li>Install the APK (enable unknown sources if necessary)</li>
+      <li>Launch the app, grant permissions, and select unpack location for OBB if prompted</li>
+      <li>The game should start. If it crashes on launch, the OBB may not be placed correctly.</li>
+    </ul>
+    <p class="note">If you want a better guides regarding Android installation, you can check his own guide <a href="https://gist.github.com/xXBuilderBXx/2aac2f9491233d2351ac68ee3f4e5663" target="_blank">here</a></p>
+
+     <!-- <h1>Windows (PC)</h1>
+    <p>The Community Edition 1A/1B are unavailable on PC, but you can install an older version (v4.13.0), though it may be buggy.</p>
+    <ul>
+      <li>Download via MEGA or Google Drive (both ~1.63 GB)</li>
+      <li>Steam may work if you previously had it installed</li>
+    </ul> -->
+
+    <h1>iOS &amp; iPadOS</h1>
+    <ul>
+      <li><strong>AppStore</strong> The game is still available on AppStore</li>
+    </ul>
+
+</body>
+</html>

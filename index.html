@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VainHub by PatPetPot</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #081022 0%, #0f1a35 25%, #0a1830 50%, #0f1a35 75%, #081022 100%);
+            color: #e6e6ff;
+            min-height: 100vh;
+            background-attachment: fixed;
+        }
+        
+        header {
+            background-color: rgba(8, 16, 40, 0.95);
+            padding: 1.5rem 5%;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+            text-align: center;
+            border-bottom: 1px solid #254077;
+        }
+        
+        .logo {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: #4c82e0;
+            text-shadow: 0 0 10px rgba(3, 19, 85, 0.5);
+        }
+        
+        .logo-icon {
+            color: #3a75e6;
+            font-size: 2.5rem;
+        }
+        
+        .title {
+            text-align: center;
+            padding: 5rem 2rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .title h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(to right, #4c82e0, #3a75e6, #2e5ac7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        .title p {
+            font-size: 1.3rem;
+            margin-bottom: 2.5rem;
+            opacity: 0.9;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.6;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(to right, #4c82e0, #2e5ac7);
+            color: white;
+            padding: 1rem 2.5rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(76, 130, 224, 0.4);
+            border: none;
+            cursor: pointer;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(76, 130, 224, 0.6);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 3rem auto;
+            padding: 0 2rem;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 4rem;
+            font-size: 2.5rem;
+            color: #4c82e0;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            margin-bottom: 5rem;
+        }
+        
+        .card {
+            background: linear-gradient(145deg, #0a1830 0%, #0f1a35 100%);
+            border-radius: 15px;
+            overflow: hidden;
+            transition: all 0.4s ease;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+            border: 1px solid #254077;
+            position: relative;
+        }
+        
+        .card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 15px 35px rgba(76, 130, 224, 0.3);
+        }
+        
+        .card-content {
+            padding: 2.5rem;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .card-icon {
+            font-size: 3rem;
+            color: #4c82e0;
+            margin-bottom: 1.5rem;
+            text-shadow: 0 0 15px rgba(76, 130, 224, 0.5);
+        }
+        
+        .card h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1.2rem;
+            color: #e6e6ff;
+        }
+        
+        .card p {
+            margin-bottom: 2rem;
+            line-height: 1.6;
+            color: #c9c9ff;
+        }
+        
+        .card-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #3a75e6;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.2s ease;
+            background: rgba(58, 117, 230, 0.1);
+            padding: 0.6rem 1.2rem;
+            border-radius: 8px;
+        }
+        
+        .card-link:hover {
+            color: #2e5ac7;
+            background: rgba(58, 117, 230, 0.2);
+            gap: 12px;
+        }
+        
+        .youtube-section {
+            text-align: center;
+            padding: 4rem 2rem;
+            background: linear-gradient(145deg, #0f1a35 0%, #0a1830 100%);
+            border-radius: 15px;
+            margin: 4rem 0;
+            border: 1px solid #254077;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        }
+        
+        .youtube-content {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .youtube-icon {
+            font-size: 4rem;
+            color: #ff0000;
+            margin-bottom: 1.5rem;
+            text-shadow: 0 0 15px rgba(255, 0, 0, 0.3);
+        }
+        
+        .youtube-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            color: #ff4d4d;
+        }
+        
+        .youtube-section p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            line-height: 1.6;
+            color: #e6e6ff;
+        }
+        
+        .youtube-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: #ff0000;
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255, 0, 0, 0.3);
+        }
+        
+        .youtube-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(255, 0, 0, 0.4);
+            gap: 15px;
+            background: #ff3333;
+        }
+        
+        @media (max-width: 768px) {
+            .title h1 {
+                font-size: 2.8rem;
+            }
+            
+            .cards {
+                grid-template-columns: 1fr;
+            }
+            
+            .card-content {
+                padding: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <i class="fas fa-crown logo-icon"></i>
+            <a href="index.html" style="text-decoration: none; color: inherit;"><span>VainHub by PatPetPot</span></a>
+        </div>
+    </header>
+
+    <section class="title">
+        <h1>Guides About Vainglory</h1>
+        <p>Hi! I'm Pat and I play Vainglory. Here, I help provide some useful information regarding the game that you can click from the buttons below.</p>
+        <p><strong>For now, only Android and iOS guide are implemented. Windows guide is under construction</strong></p>
+    </section>
+
+    <div class="container">
+        <h2 class="section-title">Guides & Resources</h2>
+        <div class="cards">
+            <div class="card">
+                <div class="card-content">
+                    <i class="fas fa-download card-icon"></i>
+                    <h3>Android and iOS</h3>
+                    <p>Step-by-step guide to download and install Vainglory on Android and iOS</p>
+                    <a href="android-ios.html" class="card-link">View Download Guide <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="card-content">
+                    <i class="fas fa-download card-icon"></i>
+                    <h3>Windows (PC)</h3>
+                    <p>Step-by-step guide to download and install Vainglory on Windows</p>
+                    <a href="windows.html" class="card-link">View Download Guide <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="card-content">
+                    <i class="fab fa-discord card-icon"></i>
+                    <h3>Discord Servers</h3>
+                    <p>Connect with other players through these active Discord communities.</p>
+                    <a href="discord.html" class="card-link">Explore Discord Servers <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="youtube-section">
+            <div class="youtube-content">
+                <i class="fab fa-youtube youtube-icon"></i>
+                <h2>My YouTube Channel</h2>
+                <p>Check out my YouTube channel for gameplay videos and live streams of Vainglory matches. Don't forget to subscribe for regular content!</p>
+                <a href="https://www.youtube.com/@patpetpotgaming" target="_blank" class="youtube-button"><i class="fab fa-youtube"></i>PatPetPot</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.card');
+            
+            function checkIfInView() {
+                cards.forEach(card => {
+                    const position = card.getBoundingClientRect();
+                    if(position.top < window.innerHeight && position.bottom >= 0) {
+                        card.style.opacity = 1;
+                        card.style.transform = 'translateY(0)';
+                    }
+                });
+            }
+            
+            cards.forEach(card => {
+                card.style.opacity = 0;
+                card.style.transform = 'translateY(50px)';
+                card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            });
+            
+            checkIfInView();
+            window.addEventListener('scroll', checkIfInView);
+        });
+    </script>
+</body>
+</html>
